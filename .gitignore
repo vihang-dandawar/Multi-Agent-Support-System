@@ -1,0 +1,102 @@
+# =========================
+# GENERAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.zip
+
+# =========================
+# ENV FILES (IMPORTANT)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# JAVA / SPRING BOOT
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.gradle/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# =========================
+# PYTHON / FASTAPI
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+*/venv*/
+*/env*/
+
+# Python build
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# NODE / REACT
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+.next/
+.vite/
+
+# =========================
+# VECTOR DB / STORAGE
+# =========================
+qdrant_db/
+
+# =========================
+# DATABASE FILES
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# EDITORS
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# DOCKER / RUNTIME
+# =========================
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# OPTIONAL (LARGE FILES)
+# =========================
+docs/*.pdf
+.DS_Store
+*.logs
+application.properties
